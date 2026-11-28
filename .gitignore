@@ -1,23 +1,36 @@
 # .NET
-bin/
-obj/
+[Bb]in/
+[Oo]bj/
 out/
+TestResults/
 *.user
 *.suo
 *.cache
+*.trx
+*.coverage
 .vs/
 appsettings.Development.json
+appsettings.*.Development.json
+appsettings.Production.json
+appsettings.Local.json
 *.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
 
 # Node / Frontend
 node_modules/
 frontend/dist/
-frontend/.env
-frontend/.env.local
-*.local
+frontend/.vite/
+frontend/.vite-temp/
+*.tsbuildinfo
 npm-debug.log*
+coverage/
 
-# OS / Editors
+# OS / Editors / Logs
+*.log
 .DS_Store
 Thumbs.db
 .vscode/
